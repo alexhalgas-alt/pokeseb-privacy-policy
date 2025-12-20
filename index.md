@@ -69,12 +69,23 @@ For any request, users can contact us using the email address provided below.
 The Application may interact with external services only through its backend.
 No personal data is sent directly from the user’s device to third-party services.
 
-8. Changes to This Privacy Policy
+ 8. Account and Data Deletion
+
+Users can request the deletion of their account and associated personal data
+(email, username, and stored content) directly within the PokeSeb app.
+
+The account deletion feature is available in the **Profile** section of the application.
+By using this feature, users can permanently delete their account and all associated data.
+
+Once the deletion request is confirmed, the account and related personal data
+are removed from the system within a reasonable timeframe.
+
+9. Changes to This Privacy Policy
 
 This Privacy Policy may be updated from time to time.
 Any changes will be published on this page.
 
-9. Contact Information
+10. Contact Information
 
 For any questions or requests regarding privacy:
 
