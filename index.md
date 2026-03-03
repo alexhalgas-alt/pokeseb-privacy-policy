@@ -2,92 +2,112 @@
 
 Last updated: 18/12/2025
 
-The PokeSeb app (“the Application”) is developed and managed by Pokeseb.
+PokeSeb (“the Application”) is developed and managed by PokeSeb.
 
-Your privacy is important to us. This Privacy Policy explains how personal data is collected, used, and protected when you use the Application.
+Your privacy is important to us. This Privacy Policy explains how personal data is collected, used, stored, and protected when you use the Application.
 
-1. Information We Collect
+1️⃣ Information We Collect
 
-The PokeSeb app may collect the following personal information:
+The Application may collect the following personal data:
 
 Email address
 
 Username
 
-Authentication data (access tokens)
+Encrypted authentication credentials
+
+Account-related technical information (such as login session tokens)
 
 This information is provided directly by the user during registration or login.
 
-2. Use of Information
+The Application does not collect:
 
-The collected data is used exclusively to:
+Location data
+
+Contacts
+
+Photos
+
+Payment information
+
+Device identifiers for advertising
+
+2️⃣ Purpose of Data Collection
+
+Collected data is used exclusively to:
 
 Create and manage user accounts
 
-Allow access to the Application’s features
+Provide access to the Application features
 
-Store and manage user content (e.g. collections, albums)
+Store and manage user collections and albums
 
-Ensure the security of the Application
+Maintain account security and prevent unauthorized access
 
-The data is not used for advertising purposes.
+The Application does not use personal data for advertising or profiling purposes.
 
-3. Data Sharing
+3️⃣ Data Sharing
 
-Personal data is not sold, traded, or shared with third parties.
+Personal data is not sold, rented, or shared with third parties.
 
-Data may be processed only by the Application’s backend, hosted on secure infrastructure.
+Data is processed only through the Application’s backend server, hosted on secure cloud infrastructure.
 
-4. Data Security
+The Application may retrieve public card information from third-party APIs (such as Pokémon TCG APIs), but no personal user data is shared with those services.
 
-We apply appropriate technical and organizational measures to protect users’ personal data, including:
+4️⃣ Data Security
 
-Secure communication via HTTPS
+We implement appropriate technical and organizational security measures, including:
 
-Authentication using secure tokens
+HTTPS encrypted communication
 
-Restricted access to personal data
+Secure token-based authentication
 
-5. Data Retention
+Server-side validation and access controls
 
-Personal data is retained only for as long as necessary for the proper functioning of the Application or until the user requests account deletion.
+Restricted database access
 
-6. User Rights
+5️⃣ Data Retention
 
-Users have the right to:
+Personal data is stored only as long as necessary to provide the Application’s services or until the user requests account deletion.
 
-Access their personal data
+6️⃣ User Rights (GDPR Compliance)
 
-Request correction or deletion of their data
+If you are located in the European Union, you have the right to:
 
-Request information about how their data is processed
+Access your personal data
 
-For any request, users can contact us using the email address provided below.
+Request correction of inaccurate data
 
-7. Third-Party Services
+Request deletion of your data
 
-The Application may interact with external services only through its backend.
-No personal data is sent directly from the user’s device to third-party services.
+Withdraw consent for data processing
 
- 8. Account and Data Deletion
+To exercise these rights, please contact us using the email below.
 
-Users can request the deletion of their account and associated personal data
-(email, username, and stored content) directly within the PokeSeb app.
+7️⃣ Account and Data Deletion
 
-The account deletion feature is available in the **Profile** section of the application.
-By using this feature, users can permanently delete their account and all associated data.
+Users can permanently delete their account and all associated personal data directly from the Profile section of the Application.
 
-Once the deletion request is confirmed, the account and related personal data
-are removed from the system within a reasonable timeframe.
+Once confirmed, the account and related data are removed from the system within a reasonable timeframe.
 
-9. Changes to This Privacy Policy
+8️⃣ Third-Party Services
 
-This Privacy Policy may be updated from time to time.
-Any changes will be published on this page.
+The Application interacts with external services only through its backend server.
 
-10. Contact Information
+No personal data is transmitted directly from the user’s device to third-party providers.
 
-For any questions or requests regarding privacy:
+9️⃣ Intellectual Property Disclaimer
 
-📧 Contact email:
+PokeSeb is an independent application and is not affiliated with, endorsed, sponsored, or specifically approved by The Pokémon Company, Nintendo, or any related entity.
+
+All referenced trademarks belong to their respective owners.
+
+🔟 Changes to This Policy
+
+This Privacy Policy may be updated periodically. Updates will be published within the Application or on the official privacy policy page.
+
+📧 Contact Information
+
+For privacy-related questions or requests:
+
 pokeseb2025@gmail.com
